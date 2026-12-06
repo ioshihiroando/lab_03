@@ -1,10 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
 [project]
 name = "catalog"
 version = "1.0.0"
+description = "Каталог учебных аудиторий с поиском и хранением в JSON"
 requires-python = ">=3.14"
+dependencies = []
 
 [project.optional-dependencies]
 dev = ["pytest", "ruff"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
